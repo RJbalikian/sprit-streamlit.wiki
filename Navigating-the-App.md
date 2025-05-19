@@ -16,21 +16,21 @@ The data uploader will allow you to upload files to the app. If you are running 
 
 After you have uploaded data, click the "Run" button to process your data using the settings specified. You may also choose to use the "Read" button to simply read in and preview the data stream before processing.
 
-# Read Data
+# Read Data (Data Preview Dashboard)
 ![Data Preview Dashboard](https://github.com/user-attachments/assets/76512d65-7214-4221-8e85-55e00bb1a165)
 
 When you use the Read button, you will be shown the Data Preview Dasbboard. You may optionally remove windows from further analysis by Click-Dragging over the windows/times that you would like to remove in the "Raw Seismic Data" tab. Note that this will reload the Data Preview chart. There is also a tab that will show you information on your data.
 
 ![image](https://github.com/user-attachments/assets/c001b0dd-60b8-4663-b732-519d284c41ea)
 
-# Run Data
+# Run Data (Results Dashboard)
 When you use the Run button, the data loaded into your session will be processed using the [sprit.run(*) command](https://github.com/RJbalikian/SPRIT-HVSR/wiki/04.-Python-API-and-SpRIT-Worfklow#example-workflow-spritrun-recommended). If you have read in data and removed windows, these will be incorporated into your processing. This will load the Results dashboard, which allows you to view, post-process, and export your processed HVSR data.
 
-# Results Dashboard
+## Results Dashboard
 ![Results Dashboard](https://github.com/user-attachments/assets/8bf6a459-271c-418e-b043-24e6300f6022)
 The Results Dashboard allows you to view, post-process, and export your processed HVSR data. Along the top of the Results Dashboard are buttons for downloading data. These are explained below:
 
-## Download Buttons
+### Download Buttons
 | Button | Downloaded Item |
 |--------|-----------------|
 | Report (.pdf)  | A PDF containing the plot, SESAME test results, and summary table  |
@@ -39,8 +39,17 @@ The Results Dashboard allows you to view, post-process, and export your processe
 | Plot (.png)    | A Portable Network Graphics (PNG) file containing the results plot |
 | Pickled (.hvsr)| A pickled/serialized file containing all the relevant information about the data, saved as a .hvsr file (this can be imported back into SpRIT for additional post-processing or review of data) |
 
+### Results Dashboard Main Page
 There are four main tabs (and the "Results" tabs has 3 subtabs), explained below:
-
+| Tab      | Information Contained |
+|----------|-----------------------|
+| Reults   | Three subtabs, including:
+* Plot: a plotly plot (currently only plotly supported for the streamlit app) showing the main "HV_Plot" figure with the results
+* Results Table: an HTML table containing a summary of the results (this is useful for copy-pasting into local spreadsheet(s)
+* Print Report: a printout of the results summary in monospace text |
+| Data     | A MiniSEED file containing the seismic data read into the app. |
+| Outliers | A Comma-Separated Values (CSV) value containing a summary table, including the results of the SESAME validation tests |
+| Info     | A Portable Network Graphics (PNG) file containing the results plot |
 
 
 
