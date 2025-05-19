@@ -1,4 +1,4 @@
-![SpRIT Logo](https://github.com/RJbalikian/SPRIT-HVSR/blob/main/sprit/resources/icon/sprit_icon.png)
+![SpRIT Logo](https://github.com/RJbalikian/SPRIT-HVSR/blob/main/sprit/resources/icon/sprit_logo.png)
 
 Welcome to the streamlit app for the [Spectral Ratio Investigation Toolset (SpRIT) HVSR](https://github.com/RJbalikian/SPRIT-HVSR) processing software.
 
