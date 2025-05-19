@@ -21,7 +21,7 @@ After you have uploaded data, click the "Run" button to process your data using 
 
 When you use the Read button, you will be shown the Data Preview Dasbboard. You may optionally remove windows from further analysis by Click-Dragging over the windows/times that you would like to remove in the "Raw Seismic Data" tab. Note that this will reload the Data Preview chart. There is also a tab that will show you information on your data.
 
-![image](https://github.com/user-attachments/assets/c001b0dd-60b8-4663-b732-519d284c41ea)
+![Info Tab](https://github.com/user-attachments/assets/c001b0dd-60b8-4663-b732-519d284c41ea)
 
 # Run Data (Results Dashboard)
 ![Results Dashboard](https://github.com/user-attachments/assets/8bf6a459-271c-418e-b043-24e6300f6022)
@@ -42,11 +42,12 @@ There are four main tabs (and the "Results" tabs has 3 subtabs), explained below
 | Tab      | Information Contained |
 |----------|-----------------------|
 | Reults   | Three subtabs, including: <br>* ***Plot***: a Plotly plot (currently only plotly supported) showing a figure with the results <br>* ***Results Table***: HTML table containing a summary of the results (useful for copy/paste into spreadsheet(s) <br>* ***Print Report***: a printout of the results summary in monospace text |
-| Data     | A MiniSEED file containing the seismic data read into the app. |
-| Outliers | A Comma-Separated Values (CSV) value containing a summary table, including the results of the SESAME validation tests |
-| Info     | A Portable Network Graphics (PNG) file containing the results plot |
+| Data     | An interactive Plotly chart showing Raw Data stream (similar to the Data Preview Dashboard) where you can remove additional windows. |
+| Outliers | An interactive Plotly chart showing the H/V curves for each window. Outlier curves can be manually selected for removal from analysis. |
+| Info     | A series of expanders showing the parameters used to process the current data. |
 
 
 # Additional Settings
-Additional settings and parameters can be adjusted by expanding the "Additional Settings" expander.
-![image](https://github.com/user-attachments/assets/163d8165-b8f7-4d7c-a49f-4467c90bf931)
+Additional settings and parameters can be adjusted by expanding the "Additional Settings" expander in the sidebar.
+
+![Additional Settings Expander in the Sidebar](https://github.com/user-attachments/assets/163d8165-b8f7-4d7c-a49f-4467c90bf931)
