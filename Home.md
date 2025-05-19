@@ -1,5 +1,6 @@
 ![SpRIT Logo](https://github.com/RJbalikian/SPRIT-HVSR/blob/main/sprit/resources/icon/SpRITLogo.svg)
 
+# Introduction
 Welcome to the streamlit app for the [Spectral Ratio Investigation Toolset (SpRIT) HVSR](https://github.com/RJbalikian/SPRIT-HVSR) processing software.
 
 This is the Wiki tutorial for the app. The actual app is located here: [https://sprithvsr.streamlit.app/](https://sprithvsr.streamlit.app/).
@@ -10,6 +11,7 @@ This is the Wiki tutorial for the app. The actual app is located here: [https://
 
 This wiki is intended to help you navigate and use the streamlit user interface to the SpRIT application. Streamlit is the primarily supported Graphical User Interface (GUI) for SpRIT, so references to this streamlit app in this wiki will just be "SpRIT GUI" or just the "app" throughout these pages.
 
+# Table of Contents
 The pages in this wiki are organized as follows:
 
 * [Accessing the SpRIT Streamlit App](https://github.com/RJbalikian/sprit-streamlit/wiki/Accessing-the-Streamlit-app) [forthcoming]
