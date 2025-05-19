@@ -1,5 +1,11 @@
 Welcome to the streamlit app for the [Spectral Ratio Investigation Toolset (SpRIT) HVSR](https://github.com/RJbalikian/SPRIT-HVSR) processing software.
 
+This is the Wiki tutorial for the app. The actual app is located here: [https://sprithvsr.streamlit.app/](https://sprithvsr.streamlit.app/).
+
+[SpRIT](https://github.com/RJbalikian/SPRIT-HVSR) is a software in python designed for processing HVSR data collected using rapid deployments of portable seismometers.
+
+[Streamlit](https://streamlit.io/) is an open-source app framework for developing and deploying interactive user interfaces for python applications.
+
 This wiki is intended to help you navigate and use the streamlit user interface to the SpRIT application. Streamlit is the primarily supported Graphical User Interface (GUI) for SpRIT, so references to this streamlit app in this wiki will just be "SpRIT GUI" or just the "app" throughout these pages.
 
 The pages in this wiki are organized as follows:
