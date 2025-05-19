@@ -14,10 +14,11 @@ This wiki is intended to help you navigate and use the streamlit user interface 
 # Table of Contents
 The pages in this wiki are organized as follows:
 
-* [Accessing the SpRIT Streamlit App](https://github.com/RJbalikian/sprit-streamlit/wiki/Accessing-the-Streamlit-app) [forthcoming]
+* [Accessing the SpRIT Streamlit App](https://github.com/RJbalikian/sprit-streamlit/wiki/Accessing-the-Streamlit-app)
     * [Web App](https://github.com/RJbalikian/sprit-streamlit/wiki/Accessing-the-Streamlit-app#web-app)
     * [Run the app locally](https://github.com/RJbalikian/sprit-streamlit/wiki/Accessing-the-Streamlit-app#local-access)
-* Loading Data into the app [forthcoming]
-* Processing Data in the app [forthcoming]
-* Downloading Data from the app [forthcoming]
-* Troubleshooting Issues with the app [forthcoming]
+* [Navigating the App](https://github.com/RJbalikian/sprit-streamlit/wiki/Navigating-the-App) [forthcoming]
+* [Loading Data into the App](https://github.com/RJbalikian/sprit-streamlit/wiki/Loading-Data-into-the-App) [forthcoming]
+* [Processing Data in the App](https://github.com/RJbalikian/sprit-streamlit/wiki/Processing-Data-in-the-App) [forthcoming]
+* [Downloading Data from the App](https://github.com/RJbalikian/sprit-streamlit/wiki/Downloading-Data-from-the-App) [forthcoming]
+* [Troubleshooting Issues with the App](https://github.com/RJbalikian/sprit-streamlit/wiki/Troubleshooting-Issues-with-the-App) [forthcoming]
