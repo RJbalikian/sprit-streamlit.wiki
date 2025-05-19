@@ -12,7 +12,7 @@ This wiki is intended to help you navigate and use the streamlit user interface 
 
 The pages in this wiki are organized as follows:
 
-* Accessing the SpRIT Streamlit App [forthcoming]
+* [Accessing the SpRIT Streamlit App](https://github.com/RJbalikian/sprit-streamlit/wiki/Accessing-the-Streamlit-app) [forthcoming]
 * Loading Data into the app [forthcoming]
 * Processing Data in the app [forthcoming]
 * Downloading Data from the app [forthcoming]
