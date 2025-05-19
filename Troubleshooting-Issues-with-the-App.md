@@ -1,0 +1,1 @@
+The best way to fix an issue and continue working is simply to push the Refresh button on your browser. This will reset the data in your app, however.
