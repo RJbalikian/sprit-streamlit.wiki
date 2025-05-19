@@ -43,10 +43,7 @@ The Results Dashboard allows you to view, post-process, and export your processe
 There are four main tabs (and the "Results" tabs has 3 subtabs), explained below:
 | Tab      | Information Contained |
 |----------|-----------------------|
-| Reults   | Three subtabs, including:
-* Plot: a plotly plot (currently only plotly supported for the streamlit app) showing the main "HV_Plot" figure with the results
-* Results Table: an HTML table containing a summary of the results (this is useful for copy-pasting into local spreadsheet(s)
-* Print Report: a printout of the results summary in monospace text |
+| Reults   | Three subtabs, including: <br> * Plot: a plotly plot (currently only plotly supported for the streamlit app) showing the main "HV_Plot" figure with the results <br> * Results Table: an HTML table containing a summary of the results (this is useful for copy-pasting into local spreadsheet(s) <br> * Print Report: a printout of the results summary in monospace text |
 | Data     | A MiniSEED file containing the seismic data read into the app. |
 | Outliers | A Comma-Separated Values (CSV) value containing a summary table, including the results of the SESAME validation tests |
 | Info     | A Portable Network Graphics (PNG) file containing the results plot |
