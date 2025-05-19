@@ -24,13 +24,11 @@ When you use the Read button, you will be shown the Data Preview Dasbboard. You 
 ![image](https://github.com/user-attachments/assets/c001b0dd-60b8-4663-b732-519d284c41ea)
 
 # Run Data (Results Dashboard)
+![Results Dashboard](https://github.com/user-attachments/assets/8bf6a459-271c-418e-b043-24e6300f6022)
+
 When you use the Run button, the data loaded into your session will be processed using the [sprit.run(*) command](https://github.com/RJbalikian/SPRIT-HVSR/wiki/04.-Python-API-and-SpRIT-Worfklow#example-workflow-spritrun-recommended). If you have read in data and removed windows, these will be incorporated into your processing. This will load the Results dashboard, which allows you to view, post-process, and export your processed HVSR data.
 
-## Results Dashboard
-![Results Dashboard](https://github.com/user-attachments/assets/8bf6a459-271c-418e-b043-24e6300f6022)
-The Results Dashboard allows you to view, post-process, and export your processed HVSR data. Along the top of the Results Dashboard are buttons for downloading data. These are explained below:
-
-### Download Buttons
+## Download Buttons
 | Button | Downloaded Item |
 |--------|-----------------|
 | Report (.pdf)  | A PDF containing the plot, SESAME test results, and summary table  |
@@ -39,15 +37,14 @@ The Results Dashboard allows you to view, post-process, and export your processe
 | Plot (.png)    | A Portable Network Graphics (PNG) file containing the results plot |
 | Pickled (.hvsr)| A pickled/serialized file containing all the relevant information about the data, saved as a .hvsr file (this can be imported back into SpRIT for additional post-processing or review of data) |
 
-### Results Dashboard Main Page
+## Results Dashboard Main Page
 There are four main tabs (and the "Results" tabs has 3 subtabs), explained below:
 | Tab      | Information Contained |
 |----------|-----------------------|
-| Reults   | Three subtabs, including: <br>* Plot: a Plotly plot (currently only plotly supported) showing a figure with the results <br>* Results Table: HTML table containing a summary of the results (useful for copy/paste into spreadsheet(s) <br>* Print Report: a printout of the results summary in monospace text |
+| Reults   | Three subtabs, including: <br>* ***Plot***: a Plotly plot (currently only plotly supported) showing a figure with the results <br>* ***Results Table***: HTML table containing a summary of the results (useful for copy/paste into spreadsheet(s) <br>* ***Print Report***: a printout of the results summary in monospace text |
 | Data     | A MiniSEED file containing the seismic data read into the app. |
 | Outliers | A Comma-Separated Values (CSV) value containing a summary table, including the results of the SESAME validation tests |
 | Info     | A Portable Network Graphics (PNG) file containing the results plot |
-
 
 
 # Additional Settings
