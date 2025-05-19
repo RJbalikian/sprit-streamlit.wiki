@@ -6,7 +6,7 @@ In both cases, it will run in a browser. [According to Streamlit](https://docs.s
 * Firefox
 * Safari
 
-The SpRIT app is designed for usage on a computer. While it will likely work on phones or tablets, the formatting may not work as well on a small screen.
+The SpRIT app is designed for usage on a personal computer. While it will likely work on phones or tablets, the formatting may not work as well on a small screen.
 
 # Web App
 The web app can be accessed at the following URL: [https://sprithvsr.streamlit.app/](https://sprithvsr.streamlit.app/).
