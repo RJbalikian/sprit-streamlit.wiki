@@ -1,0 +1,11 @@
+Welcome to the streamlit app for the [Spectral Ratio Investigation Toolset (SpRIT) HVSR](https://github.com/RJbalikian/SPRIT-HVSR) processing software.
+
+This wiki is intended to help you navigate and use the streamlit user interface to the SpRIT application. Streamlit is the primarily supported Graphical User Interface (GUI) for SpRIT, so references to this streamlit app in this wiki will just be "SpRIT GUI" or just the "app" throughout these pages.
+
+The pages in this wiki are organized as follows:
+
+* Accessing the SpRIT Streamlit App [forthcoming]
+* Loading Data into the app [forthcoming]
+* Processing Data in the app [forthcoming]
+* Downloading Data from the app [forthcoming]
+* Troubleshooting Issues with the app [forthcoming]
